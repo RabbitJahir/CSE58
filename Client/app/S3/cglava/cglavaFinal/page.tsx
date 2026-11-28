@@ -19,7 +19,7 @@ export default function Page() {
           target="_blank"
           rel="noopener noreferrer"
             >
-          matrix formulas<sub> -Kanji</sub>
+          matrix formulas<sub>- Kanji</sub>
         </Link>
 
         <Link
@@ -37,7 +37,7 @@ export default function Page() {
           target="_blank"
           rel="noopener noreferrer"
             >
-          Matrix Questions<sub> -Kanji</sub>
+          Matrix Questions<sub>- Kanji</sub>
         </Link>
         
         <Link
@@ -46,7 +46,7 @@ export default function Page() {
           target="_blank"
           rel="noopener noreferrer"
             >
-          Linear Algebra Ques<sub> -Kanji</sub>
+          Linear Algebra Ques<sub>- Kanji</sub>
         </Link>
 
         <Link
@@ -55,7 +55,16 @@ export default function Page() {
           target="_blank"
           rel="noopener noreferrer"
             >
-          Solid Geometry Ques<sub> -Kanji</sub>
+          Solid Geometry Ques<sub>- Kanji</sub>
+        </Link>
+
+        <Link
+          href="/S3/cglava/cglava_solid_geo.pdf"
+          className="SubButton"
+          target="_blank"
+          rel="noopener noreferrer"
+            >
+          Solid Geometry Solve<sub>- by Ananda</sub>
         </Link>
 
       </main>
