@@ -32,6 +32,15 @@ export default function Page() {
         </Link>
 
         <Link
+          href="/S3/cglava/vector.pdf"
+          className="SubButton"
+          target="_blank"
+          rel="noopener noreferrer"
+            >
+          Vector <sub>- by Ananda</sub>
+        </Link>
+
+        <Link
           href="/S3/cglava/cglava_matrix_book_questions.pdf"
           className="SubButton"
           target="_blank"
@@ -40,6 +49,15 @@ export default function Page() {
           Matrix Questions<sub>- Kanji</sub>
         </Link>
         
+        <Link
+          href="/S3/cglava/matrix_solve_formula.pdf"
+          className="SubButton"
+          target="_blank"
+          rel="noopener noreferrer"
+            >
+          Matrix solve <sub>- by Thomas</sub>
+        </Link>
+
         <Link
           href="/S3/cglava/cglava_linear-algebra_book_questions.pdf"
           className="SubButton"
